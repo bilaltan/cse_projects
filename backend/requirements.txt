@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+PyGithub
+firebase-admin
+google-generativeai
+httpx
+pydantic
+python-dotenv
+pytest
+pytest-asyncio
